@@ -7,5 +7,5 @@ version = "0.2.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 authors = ["FreeSynergy <support@freesynergy.net>"]
-repository = "https://github.com/FreeSynergy-Net/fs-lib-tuf"
+repository = "https://github.com/FreeSynergy-Net/fs-signing-tuf"
 rust-version = "1.95"

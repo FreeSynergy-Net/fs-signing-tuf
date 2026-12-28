@@ -1,4 +1,4 @@
-# Open work – fs-signing-tuf (repo still named fs-lib-tuf)
+# Open work – fs-signing-tuf
 
 Open items for this repo. Done = tick the line in the same commit that does the work.
 
@@ -10,7 +10,7 @@ Open items for this repo. Done = tick the line in the same commit that does the 
 - [ ] 23.12. Built-in root as data · where the root of a source comes from (the source record); the object takes it as `Option<Vec<u8>>`
 - [ ] 23.12. Display for errors · `StateFault` has one; the refusals are the contract's `TrustRefusal`; check whether a typed error with Display is still wanted
 - [ ] 23.12. `TufState` in the module's standard store · the real implementor (separate wave); until then only `MemoryState`
-- [ ] 23.12. Repo rename fs-lib-tuf -> fs-signing-tuf · Strategy/user step (GitHub rename, then URLs in Cargo.toml and README); the crate is already renamed
+- [x] 28.12. The repository is `fs-signing-tuf` (user created it; history of fs-lib-tuf kept on this branch; the old repo `fs-lib-tuf` is deleted by the user later).
 - [ ] 23.12. Catalog module swap · fs-module-catalog `trust_tuf.rs` deleted and `standard_trust` takes `fs_signing_tuf::Tuf` after 0.2.0 is tagged and indexed; security list row
 - [ ] 23.12. More than 16 new roots since the last check lock the source · honest limit (README); option: believe 16 and continue at the next check, not built
 - [x] 23.12. Fast-forward recovery (TUF 5.3.11) and the counted questions · done on `unreviewed/signing-tuf-r1`
